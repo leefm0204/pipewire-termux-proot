@@ -111,6 +111,7 @@ Cookie: 71dd:408d
 The output should match what you see in Termux. Audio applications inside the proot can now play and record through PipeWire, which routes audio through Android's AAudio/Oboe stack.
 
 There is no need to start PipeWire with `systemctl` inside proot-distro Ubuntu — as long as the same `PULSE_SERVER` is used. 
+
 besides that, my recent experienced where the is no sound when i play song via a terminal music player app call  'musinator'. 
 but after export PIPEWIRE_RUNTIME_DIR=/tmp & export PIPEWIRE_CONFIG_DIR=~/.config/pipewire it back to normal.
 ```
