@@ -89,8 +89,11 @@ meson compile -C builddir
 meson install -C builddir
 
 chmod +x $PROJECT_DIR/startpipewire
-cp $PROJECT_DIR/startpipewire $TERMUX_PREFIX/bin
 
-# Copy default configurations
-cp -r $TERMUX_PREFIX/share/pipewire $HOME/.config/
-cp -r $TERMUX_PREFIX/share/wireplumber $HOME/.config/
+cp -v $PROJECT_DIR/startpipewire $TERMUX_PREFIX/bin
+cp -r -v  $TERMUX_PREFIX/share/pipewire $HOME/.config/
+cp -r -v $TERMUX_PREFIX/share/wireplumber $HOME/.config/
+
+ls -l $HOME/.config/pipewire
+ls -l $HOME/.config/wireplumber
+ls -l $TERMUX_PREFIX/bin/startpipewire
